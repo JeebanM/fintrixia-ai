@@ -85,3 +85,4 @@
 [2026-11-29] test: verify edge-case coverage and assertion checks
 [2026-12-01] fix: harden input validation and error boundaries
 [2026-12-02] chore: sync environment configs and build pipeline artifacts
+[2026-12-03] docs: refine README examples and quick-start instructions
