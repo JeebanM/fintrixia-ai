@@ -92,3 +92,4 @@
 [2026-12-08] refactor: optimize module loading and clean up unused imports
 [2026-12-08] refactor: optimize module loading and clean up unused imports
 [2026-12-10] perf: optimize memory footprint and async event handling
+[2026-12-11] fix: harden input validation and error boundaries
