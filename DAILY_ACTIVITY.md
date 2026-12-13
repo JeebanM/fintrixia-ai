@@ -94,3 +94,4 @@
 [2026-12-10] perf: optimize memory footprint and async event handling
 [2026-12-11] fix: harden input validation and error boundaries
 [2026-12-12] chore: sync environment configs and build pipeline artifacts
+[2026-12-13] docs: refine README examples and quick-start instructions
