@@ -95,3 +95,4 @@
 [2026-12-11] fix: harden input validation and error boundaries
 [2026-12-12] chore: sync environment configs and build pipeline artifacts
 [2026-12-13] docs: refine README examples and quick-start instructions
+[2026-12-14] refactor: improve logging output and diagnostics formatting
